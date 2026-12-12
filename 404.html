@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ZenithRazor | Coder &amp; Developer, Head of Artics</title>
+<meta name="description" content="ZenithRazor is a coder and developer focused on Discord bots, hosting and cloud infrastructure, and the Head of Artics.">
+<meta name="theme-color" content="#ffffff">
+<meta name="author" content="ZenithRazor">
+<link rel="canonical" href="https://zenithrazor.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ZenithRazor"><meta property="og:title" content="ZenithRazor | Coder &amp; Developer, Head of Artics"><meta property="og:description" content="ZenithRazor is a coder and developer focused on Discord bots, hosting and cloud infrastructure, and the Head of Artics."><meta property="og:url" content="https://zenithrazor.com/"><meta property="og:image" content="https://zenithrazor.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ZenithRazor | Coder &amp; Developer, Head of Artics"><meta name="twitter:description" content="ZenithRazor is a coder and developer focused on Discord bots, hosting and cloud infrastructure, and the Head of Artics."><meta name="twitter:image" content="https://zenithrazor.com/og-image.png">
+<link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="/logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"ZenithRazor","url":"https://zenithrazor.com/","image":"https://zenithrazor.com/logo.png","jobTitle":"Coder & Developer, Head of Artics","description":"Coder and developer focused on Discord bots, hosting and cloud infrastructure.","knowsAbout":["Discord bots","Hosting","Cloud infrastructure","Marketing","Web development","App development"],"email":"contact@zenithrazor.com","sameAs":["https://github.com/zenithrazor","https://instagram.com/zenithrazor"],"worksFor":{"@type":"Organization","name":"Artics","url":"https://www.artics.in"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem("zr-theme-v1")==="dark"){document.documentElement.setAttribute("data-theme","dark");document.querySelector('meta[name=theme-color]').setAttribute("content","#000000")}}catch(e){}</script>
+<noscript><style>#load,#curtain,#cur,#tr,#gl{display:none}.page{display:block!important;min-height:0}.rv{opacity:1!important;transform:none!important}#menu,.burger{display:none!important}</style></noscript>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="load"><div class="ld"><img src="zenith.jpg" alt="ZenithRazor"></div></div>
+<div id="curtain"><img src="zenith.jpg" alt=""></div>
+<canvas id="tr"></canvas>
+<div id="cur"></div>
+<div id="pg"></div>
+<button id="up" aria-label="Back to top">↑</button>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header>
+  <a href="/" class="brand" aria-label="ZenithRazor home"><img src="zenith.jpg" alt="ZenithRazor" width="115" height="46"></a>
+  <nav class="d" aria-label="Main"><a href="/" data-r="home">Home</a><a href="/about" data-r="about">About</a><a href="/work" data-r="work">Work</a><a href="/artics" data-r="artics">Artics</a><a href="/contact" data-r="contact">Contact</a></nav>
+  <div class="ctl"><button class="ic" id="th" aria-label="Toggle light and dark theme"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button><button class="burger" id="bg" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button></div>
+</header>
+
+<div id="menu">
+  <a href="/">Home</a><a href="/about">About</a><a href="/work">Work</a><a href="/artics">Artics</a><a href="/contact">Contact</a>
+  <div class="soc">
+    <a href="https://github.com/zenithrazor" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a>
+    <a href="https://instagram.com/zenithrazor" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+    <a href="mailto:contact@zenithrazor.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></a>
+  </div>
+  <small>CODER &amp; DEVELOPER / HEAD OF ARTICS</small>
+</div>
+
+<main id="main" tabindex="-1">
+<!-- ============ HOME ============ -->
+<section class="page" id="home">
+  <div class="orbit" aria-hidden="true"><svg class="rt" viewBox="0 0 200 200"><defs><path id="ring" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text font-size="14" font-weight="800" fill="currentColor"><textPath href="#ring" textLength="500" lengthAdjust="spacing">ZENITHRAZOR • CODER &amp; DEVELOPER • </textPath></text></svg><img src="logo-small.jpg" alt=""></div>
+  <span class="tag">Coder &amp; Developer</span>
+  <h1>Hi, I'm<br><em>ZenithRazor.</em></h1>
+  <p class="l">I build Discord bots, and the hosting and cloud infrastructure they run on. I'm also the Head of Artics.</p>
+  <a class="btn p" href="/work">See my work</a><a class="btn" href="/contact">Get in touch</a>
+  <div class="banner"><img src="banner.jpg" alt="ZenithRazor banner" width="1400" height="475"></div>
+  <div class="stats">
+    <div class="stat rv"><b><span data-c="3">0</span></b><small>focus areas</small></div>
+    <div class="stat rv"><b><span data-c="1">0</span></b><small>agency led</small></div>
+  </div>
+  <div class="mq" aria-hidden="true"><div>DISCORD BOTS ● HOSTING ● CLOUD INFRASTRUCTURE ● CODE ● DISCORD BOTS ● HOSTING ● CLOUD INFRASTRUCTURE ● CODE ● DISCORD BOTS ● HOSTING ● CLOUD INFRASTRUCTURE ● CODE ● DISCORD BOTS ● HOSTING ● CLOUD INFRASTRUCTURE ● CODE ● </div></div>
+  <div class="vals">
+    <div class="val rv"><h3>Discord bots</h3><p>Bots and tooling for Discord servers and communities.</p></div>
+    <div class="val rv"><h3>Hosting</h3><p>Getting projects online and keeping them available.</p></div>
+    <div class="val rv"><h3>Cloud infrastructure</h3><p>The servers and services everything else runs on.</p></div>
+  </div>
+  <blockquote class="rv">Build it. Host it. <em style="font-style:normal;border-bottom:6px solid var(--fg)">Keep it running.</em></blockquote>
+  <div class="grid">
+    <div class="card rv"><h3>What I do</h3><p>Artics, marketing, hosting, web and app development, and more.</p><a class="lk" href="/work">See the work</a></div>
+    <div class="card rv"><h3>Head of Artics</h3><p>Alongside development, I lead Artics, a creative marketing agency.</p><a class="lk" href="/artics">About my role</a></div>
+  </div>
+  <div class="band rv"><h2>Have something to build or host?</h2><p class="l" style="color:inherit;opacity:.8">Tell me what you're working on and I'll get back to you.</p><a class="btn p" href="/contact">Get in touch</a><a class="btn" href="/about">About me</a></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="page" id="about">
+  <span class="tag">About ZenithRazor</span>
+  <h1>Code that <em>stays online.</em></h1>
+  <p class="l" style="max-width:760px">I'm ZenithRazor, a coder and developer focused on Discord bots, hosting and cloud infrastructure. I also lead Artics as its Head. I like projects that go live and keep running.</p>
+  <blockquote class="rv">Build it. Host it. <em style="font-style:normal;border-bottom:6px solid var(--fg)">Keep it running.</em></blockquote>
+  <h2 class="sub">What I work on</h2>
+  <div class="grid" style="margin-top:24px">
+    <div class="card rv"><h3>Discord bots</h3><p>Designing and building bots for Discord servers and communities.</p></div>
+    <div class="card rv"><h3>Hosting</h3><p>Putting projects online and keeping them available.</p></div>
+    <div class="card rv"><h3>Cloud infrastructure</h3><p>Setting up and maintaining the infrastructure services run on.</p></div>
+  </div>
+  <p style="margin-top:40px"><a class="btn p" href="/work">See my work</a><a class="btn" href="/contact">Say hello</a></p>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="page" id="work">
+  <span class="tag">Work</span>
+  <h1>The <em>work.</em></h1>
+  <p class="l">What I do, in brief. And more.</p>
+  <div class="grid">
+    <div class="card rv"><p class="meta">01</p><h3>Artics</h3><p>Head of Artics, a creative marketing agency.</p><a class="lk" href="https://www.artics.in" target="_blank" rel="noopener noreferrer">artics.in ↗</a></div>
+    <div class="card rv"><p class="meta">02</p><h3>Marketing</h3><p>Creative marketing, as the head of a marketing agency.</p></div>
+    <div class="card rv"><p class="meta">03</p><h3>Hosting Developer</h3><p>Setting up and running hosting for projects.</p></div>
+    <div class="card rv"><p class="meta">04</p><h3>Web Developer</h3><p>Building websites and web apps.</p></div>
+    <div class="card rv"><p class="meta">05</p><h3>App Developer</h3><p>Building apps.</p></div>
+    <div class="card rv"><p class="meta">06</p><h3>Coder</h3><p>Writing code for bots, tools and more.</p></div>
+    <div class="card rv"><p class="meta">07</p><h3>Discord Bots</h3><p>Bots and tooling for Discord communities.</p></div>
+    <div class="card rv"><p class="meta">08</p><h3>Cloud Infrastructure</h3><p>The servers and services that keep things running.</p></div>
+  </div>
+  <div class="band rv"><h2>Want something built?</h2><p class="l" style="color:inherit;opacity:.8">Send me a message about your project.</p><a class="btn p" href="/contact">Get in touch</a></div>
+</section>
+
+<!-- ============ ARTICS ============ -->
+<section class="page" id="artics">
+  <span class="tag">Artics</span>
+  <h1>Head of <em>Artics.</em></h1>
+  <p class="l">Alongside my work as a developer, I'm the Head of Artics, a creative marketing agency.</p>
+  <div class="band rv"><h2>Visit Artics</h2><p class="l" style="color:inherit;opacity:.8">Services, team and everything else about the agency lives on its own site.</p><a class="btn p" href="https://www.artics.in" target="_blank" rel="noopener noreferrer">artics.in ↗</a></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="page" id="contact">
+  <span class="tag">Contact</span>
+  <h1>Let's <em>talk.</em></h1>
+  <p class="l">Reach me by email or on GitHub, Instagram or Discord, or send a message below. I'll reply personally.</p>
+  <div class="contacts">
+    <div class="ct"><div class="who"><span class="ico"><svg viewBox="0 0 24 24" role="img" aria-label="Email"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></span><div><small>Email</small><b><a id="em" href="#"></a></b></div></div><button class="btn" type="button" id="cpe">Copy email</button></div>
+    <div class="ct"><div class="who"><span class="ico"><svg class="st" viewBox="0 0 24 24" role="img" aria-label="GitHub"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></span><div><small>GitHub</small><b>@zenithrazor</b></div></div><a class="btn" href="https://github.com/zenithrazor" target="_blank" rel="noopener noreferrer">Open</a></div>
+    <div class="ct"><div class="who"><span class="ico"><svg viewBox="0 0 24 24" role="img" aria-label="Instagram"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><div><small>Instagram</small><b>@zenithrazor</b></div></div><a class="btn" href="https://instagram.com/zenithrazor" target="_blank" rel="noopener noreferrer">Open</a></div>
+    <div class="ct"><div class="who"><span class="ico"><svg viewBox="0 0 24 24" role="img" aria-label="Discord"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></span><div><small>Discord</small><b>ZenithRazor</b></div></div><button class="btn" type="button" data-copy="ZenithRazor">Copy username</button></div>
+  </div>
+  <form id="f" onsubmit="return false">
+    <input id="n" placeholder="Topic" aria-label="Topic" required>
+    <textarea id="m" placeholder="Message" aria-label="Message" required></textarea>
+    <div><a class="btn p" id="gm" target="_blank" rel="noopener noreferrer" href="#">Send in Gmail</a><a class="btn" id="ml" href="#">Use email app</a><button class="btn" id="cc" type="button">Copy message</button></div>
+    <small id="st" style="font-family:'Space Mono',ui-monospace,monospace;color:var(--muted)">On phones this opens the Gmail app with your topic and message filled in. Press Send there.</small>
+  </form>
+</section>
+</main>
+
+<footer><span><b>ZENITHRAZOR</b> · Coder &amp; Developer / Head of Artics</span><span><a class="u" href="https://github.com/zenithrazor" target="_blank" rel="noopener noreferrer">GitHub</a> &nbsp; <a class="u" href="https://instagram.com/zenithrazor" target="_blank" rel="noopener noreferrer">Instagram</a> &nbsp; <a class="u" href="mailto:contact@zenithrazor.com">Email</a> &nbsp; <span style="color:var(--muted)">© 2026 ZenithRazor</span></span></footer>
+
+<script src="app.js"></script>
+</body>
+</html>
