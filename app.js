@@ -1,6 +1,6 @@
 (function(){
 "use strict";
-var EMAIL="contact@zenithrazor.com";
+var EMAIL="zenith@artics.in";
 var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
 var root=document.documentElement,FILE=location.protocol==="file:";
 var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
